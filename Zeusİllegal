@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phonk World</title>
+    <style>
+        /* Modern ve Havalı Phonk Teması */
+        body {
+            background-color: #121212; /* Koyu arka plan */
+            color: #fff; /* Beyaz yazılar */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            text-align: center;
+        }
+
+        .container {
+            border: 2px solid #58a6ff; /* Mavi kenarlık */
+            padding: 40px;
+            border-radius: 20px;
+            background: #1c1c1c;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+        }
+
+        h1 {
+            color: #58a6ff;
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px #000;
+        }
+
+        p {
+            font-size: 1.2rem;
+            color: #ccc;
+        }
+
+        /* Phonk Müziği İçin Gizli Audio */
+        audio {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>// PHONK ON! //</h1>
+        <p>Arka planda phonk müziği çalıyor...</p>
+        
+        <audio controls autoplay loop>
+            <source src="MÜZİK_LİNKİNİ_BURAYA_YAPISTIR" type="audio/mpeg">
+            Tarayıcınız ses öğesini desteklemiyor.
+        </audio>
+    </div>
+
+</body>
+</html>
